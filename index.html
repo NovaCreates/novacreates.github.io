@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Novacreat portfolio</title>
+<meta name="claude:search" content="A Roblox developer's portfolio page. Visitors see current roles, three Roblox games with pictures and play links, social content accounts with view counts, and how to get in touch on Discord. Illustrated with a blocky floating obstacle course in a bright blue sky. Also a personal site, dev showcase or game developer resume.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1c38);--ink:light-dark(#10243e,#eef6ff);--sky:light-dark(#6cc8ff,#152a5c);--low:light-dark(#d9f2ff,#3f6cb4);--sun:light-dark(#ffc933,#f4e9b8);--line:light-dark(#10243e,#7f9cc9);--red:#d93422}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,"Trebuchet MS",sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(32px,4vw,42px);margin-bottom:28px}h3{font-size:25px}
+p{margin:12px 0 0;max-width:60ch}
+a{color:inherit}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+header{overflow:hidden;background:linear-gradient(var(--sky),var(--low))}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:0 clamp(14px,3vw,28px);padding-block:6px}
+nav a{display:flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+nav .name{font-weight:800;font-size:20px;margin-right:auto}
+.go{display:flex;flex-wrap:wrap;gap:0 12px}
+.intro{padding-top:clamp(28px,4vw,48px)}
+.intro p{font-size:19px;max-width:46ch}
+#scene{display:block;width:100%;height:clamp(330px,43vw,640px);overflow:visible}
+section{padding-block:clamp(44px,6vw,80px)}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:36px}
+.roles div{border-top:6px solid var(--line);padding-top:18px}
+.stats{margin-top:36px}#content h2{margin-bottom:0}#content .play{border:2px solid var(--line)}
+.big{display:block;font-size:clamp(40px,4.4vw,52px);font-weight:800;line-height:1}
+#games{background:#ffc933;color:#10243e}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px}
+article{background:#fff;border-radius:6px;overflow:hidden}
+article img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+article{display:flex;flex-direction:column}article>div{padding:20px;flex:1;display:flex;flex-direction:column;align-items:flex-start}article p{margin-bottom:18px}article .play{margin-top:auto}
+.play{display:inline-flex;align-items:center;min-height:48px;margin-top:18px;padding:0 20px;border-radius:6px;background:#10243e;color:#fff;font-weight:500;text-decoration:none}
+.play:hover{background:#2f62e0;color:#fff}
+.alt{background:#fff;color:#10243e}
+#contact{background:var(--red);color:#fff}
+#contact .in{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
+#contact h2{margin:0}
+button{font:500 17px Rubik,sans-serif;min-height:52px;padding:0 24px;border:0;border-radius:6px;background:#fff;color:#10243e;cursor:pointer}
+button:hover{background:#ffe9a8}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+footer{padding-block:24px;font-size:14px}
+@media(max-width:520px){nav{flex-wrap:nowrap;gap:0 12px;font-size:15px}nav .name{font-size:17px}}
+</style></head><body>
+<div class="bar"><nav class="in" aria-label="Main"><a class="name" href="#top">Novacreat</a><a href="#work">Work</a><a href="#games">Games</a><a href="#content">Content</a><a href="#contact">Contact</a></nav></div>
+<header id="top">
+<div class="in intro"><h1>Novacreat</h1><p><strong>Principal gameplay engineer</strong></p><p>I make Roblox games and help run them. Administrator and developer at TADA Games.</p><div class="go"><a class="play" href="#games">See my games</a><a class="play alt" href="#contact">Contact me</a></div></div>
+<svg id="scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A blocky character climbing a floating obstacle course toward a flag"></svg>
+</header>
+<main>
+<section id="work"><div class="in"><h2>What I'm working on</h2><div class="roles">
+<div><h3>TADA Games</h3><p>Administrator and developer. I help run the studio and work on its cruise ship tycoon, Ocean Empire. Our Roblox group reached 1,000 members in December 2026.</p></div>
+<div><h3>My own games</h3><p>I made Outfit Loader and Weird Guests myself, separate from the studio.</p></div>
+</div></div></section>
+<section id="games"><div class="in"><h2>Games</h2><div class="games" id="list"></div></div></section>
+<section id="content"><div class="in"><h2>Content I run</h2><p>I run <strong>Kiptellsstories</strong> on Instagram and YouTube, plus other AI content accounts.</p><div class="roles stats">
+<div><span class="big">4.3 million</span><p>Instagram views across my accounts in 30 days, as of December 2026.</p><a class="play" href="https://www.instagram.com/kiptellsstories/" target="_blank" rel="noopener">Kiptellsstories on Instagram</a></div>
+<div><span class="big">1.8 million</span><p>YouTube views across my accounts, and growing.</p><a class="play" href="https://www.youtube.com/@kiptellsstories" target="_blank" rel="noopener">Kiptellsstories on YouTube</a></div>
+</div></div></section>
+<section id="contact"><div class="in"><div><h2>Want to work together?</h2><p>Message me on Discord: <strong>Novacreat</strong>. I'm on Pacific time.</p></div><button id="copy" type="button" aria-live="polite">Copy Discord username</button></div></section>
+</main>
+<footer><div class="in">Made by Novacreat. Not affiliated with or endorsed by Roblox Corporation.</div></footer>
+<script>
+{
+const P=(pts,f)=>`<polygon points="${pts.map(p=>p.join()).join(' ')}" fill="${f}"/>`;
+// Isometric box: x,y is the centre of its base; w,d,h are in units of u; c is [top, left, right]
+const box=(x,y,w,d,h,u,c)=>{
+  const X=x-(w-d)*u/2,Y=y-h*u-(w+d)*u/4,H=h*u;
+  const r=[X+w*u,Y+w*u/2],f=[X+(w-d)*u,Y+(w+d)*u/2],l=[X-d*u,Y+d*u/2],dn=p=>[p[0],p[1]+H];
+  return P([l,f,dn(f),dn(l)],c[1])+P([f,r,dn(r),dn(f)],c[2])+P([[X,Y],r,f,l],c[0]);
+};
+const C={red:['#ff6a55','#e8412c','#b52a1a'],yel:['#ffe07a','#ffc933','#d99a14'],blu:['#5b8dff','#2f62e0','#1f45a8'],wht:['#ffffff','#dbe8f5','#b3c8de'],grs:['#7fd65a','#57b038','#3d8a28'],drt:['#b57a4a','#96603a','#70452a'],skn:['#ffd9a8','#f7c288','#d99c62'],ink:['#33507a','#223a5e','#152642']};
+const tree=(x,y,u)=>box(x,y,.7,.7,2,u,C.drt)+box(x,y-1.8*u,2.4,2.4,1.5,u,C.grs)+box(x,y-3.3*u,1.4,1.4,1,u,C.grs);
+const isle=(x,y,w,u)=>box(x,y+2.4*u,w*.6,w*.6,1.6,u,C.drt)+box(x,y+1.2*u,w,w,1.2,u,C.drt)+box(x,y,w,w,.6,u,C.grs);
+const cloud=(x,y,u)=>`<g opacity=".8">${box(x,y,5,2,1,u,C.wht)+box(x+u,y-u,2.4,1.4,1,u,C.wht)}</g>`;
+const guy=(x,y,u,top=C.red,leg=C.ink,skin=C.skn,hat=C.yel)=>{
+  const hy=y-4*u;
+  const eye=o=>P([[o,hy-.35*u],[o+.2*u,hy-.25*u],[o+.2*u,hy+.1*u],[o,hy]],'#10243e');
+  return box(x,y,2,1,2,u,leg)+box(x-1.5*u,y-3*u,1,1,2,u,skin)+box(x,y-2*u,2,1,2,u,top)+box(x+1.5*u,y-1.25*u,1,1,2,u,skin)
+  +box(x,hy,1.3,1.3,1.2,u,skin)+eye(x-.95*u)+eye(x-.45*u)+box(x,hy-1.2*u,1.4,1.4,.35,u,hat);
+};
+const flag=(x,y,u)=>`<rect x="${x-3}" y="${y-6*u}" width="6" height="${6*u}" fill="#fff"/>`+P([[x+3,y-6*u],[x+3.4*u,y-4.9*u],[x+3,y-3.8*u]],'#e8412c');
+document.getElementById('scene').innerHTML=
+ `<circle cx="850" cy="110" r="66" style="fill:var(--sun)"/>`
+ +cloud(120,120,20)+cloud(500,110,15)+cloud(1090,420,22)+cloud(560,470,24)
+ +isle(170,360,7,24)+tree(105,345,20)+tree(215,318,17)
+ +box(385,420,3,3,1,24,C.red)+box(505,370,3,3,1,24,C.yel)
+ +box(630,325,3.4,3.4,1,24,C.blu)+guy(630,301,17)
+ +box(765,300,3,3,1,24,C.wht)+box(880,250,2.6,2.6,1,24,C.red)
+ +isle(1040,225,6,23)+tree(1090,215,16)+flag(1010,212,20);
+const games=[
+ ['Ocean Empire','ocean-empire','Developer with TADA Games. I did some of the scripting and modeling.','71320594584704','A cruise ship at sea at sunset'],
+ ['Outfit Loader','outfit-loader','My own game. I made the whole thing.','76885470605512','A row of characters wearing different outfits'],
+ ['Weird Guests','weird-guests','My own game. I made the whole thing.','81573786102190','A character under falling purple pianos with one heart left']
+];
+document.getElementById('list').innerHTML=games.map(([n,f,did,id,alt])=>
+ `<article><img src="img/${f}.jpg" alt="${alt}"><div><h3>${n}</h3><p>${did}</p><a class="play" href="https://www.roblox.com/games/${id}/" target="_blank" rel="noopener" aria-label="Play ${n} on Roblox">Play on Roblox</a></div></article>`).join('');
+const b=document.getElementById('copy');
+b.onclick=async()=>{try{await navigator.clipboard.writeText('Novacreat');b.textContent='Copied'}catch{b.textContent='Username: Novacreat'}};
+}
+</script>
+</body></html>
