@@ -1,108 +1,252 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Novacreat portfolio</title>
-<meta name="claude:search" content="A Roblox developer's portfolio page. Visitors see current roles, three Roblox games with pictures and play links, social content accounts with view counts, and how to get in touch on Discord. Illustrated with a blocky floating obstacle course in a bright blue sky. Also a personal site, dev showcase or game developer resume.">
+<meta name="claude:search" content="A Roblox gameplay engineer's interactive portfolio. Visitors push giant letters around, knock the hat off a pinstripe-suited avatar, browse three games, play a small piano-dodging game and copy a Discord username. Bold marigold and black pinstripe look. Also a personal site or developer showcase.">
+<meta name="description" content="Novacreat is a principal gameplay engineer making Roblox games.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;800&display=swap">
+<link rel="icon" href="img/headshot.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1c38);--ink:light-dark(#10243e,#eef6ff);--sky:light-dark(#6cc8ff,#152a5c);--low:light-dark(#d9f2ff,#3f6cb4);--sun:light-dark(#ffc933,#f4e9b8);--line:light-dark(#10243e,#7f9cc9);--red:#d93422}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--gold:#f7b516;--ink:#15130f;--paper:#fff;--plum:#6b2fa3}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,"Trebuchet MS",sans-serif;overflow-x:clip}
-h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
-h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(32px,4vw,42px);margin-bottom:28px}h3{font-size:25px}
-p{margin:12px 0 0;max-width:60ch}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--gold);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h2,.anton{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.02}
+h2{font-size:clamp(40px,7vw,84px)}
 a{color:inherit}
 .in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
-header{overflow:hidden;background:linear-gradient(var(--sky),var(--low))}
-html{scroll-behavior:smooth;scroll-padding-top:60px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
-nav{display:flex;flex-wrap:wrap;gap:0 clamp(14px,3vw,28px);padding-block:6px}
-nav a{display:flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none}
-nav a:hover{text-decoration:underline;text-underline-offset:5px}
-nav .name{font-weight:800;font-size:20px;margin-right:auto}
-.go{display:flex;flex-wrap:wrap;gap:0 12px}
-.intro{padding-top:clamp(28px,4vw,48px)}
-.intro p{font-size:19px;max-width:46ch}
-#scene{display:block;width:100%;height:clamp(330px,43vw,640px);overflow:visible}
-section{padding-block:clamp(44px,6vw,80px)}
-.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:36px}
-.roles div{border-top:6px solid var(--line);padding-top:18px}
-.stats{margin-top:36px}#content h2{margin-bottom:0}#content .play{border:2px solid var(--line)}
-.big{display:block;font-size:clamp(40px,4.4vw,52px);font-weight:800;line-height:1}
-#games{background:#ffc933;color:#10243e}
-.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px}
-article{background:#fff;border-radius:6px;overflow:hidden}
-article img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
-article{display:flex;flex-direction:column}article>div{padding:20px;flex:1;display:flex;flex-direction:column;align-items:flex-start}article p{margin-bottom:18px}article .play{margin-top:auto}
-.play{display:inline-flex;align-items:center;min-height:48px;margin-top:18px;padding:0 20px;border-radius:6px;background:#10243e;color:#fff;font-weight:500;text-decoration:none}
-.play:hover{background:#2f62e0;color:#fff}
-.alt{background:#fff;color:#10243e}
-#contact{background:var(--red);color:#fff}
-#contact .in{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
-#contact h2{margin:0}
-button{font:500 17px Rubik,sans-serif;min-height:52px;padding:0 24px;border:0;border-radius:6px;background:#fff;color:#10243e;cursor:pointer}
-button:hover{background:#ffe9a8}
-:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-footer{padding-block:24px;font-size:14px}
-@media(max-width:520px){nav{flex-wrap:nowrap;gap:0 12px;font-size:15px}nav .name{font-size:17px}}
+section{padding-block:clamp(56px,8vw,112px)}
+.stripe{background:repeating-linear-gradient(90deg,var(--ink) 0 26px,#35312a 26px 28px);color:#fff}
+.white{background:var(--paper)}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.stripe :focus-visible{outline-color:var(--gold)}
+
+.bar{position:fixed;z-index:9;top:14px;left:0;right:0;display:flex;justify-content:center;pointer-events:none}
+nav{pointer-events:auto;display:flex;align-items:center;gap:clamp(2px,1vw,10px);background:var(--ink);color:#fff;border-radius:99px;padding:6px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 clamp(9px,1.4vw,16px);border-radius:99px;font-weight:500;font-size:15px;text-decoration:none}
+nav a:hover{background:#3a362e}
+nav .name{font:400 20px Anton,Impact,sans-serif}
+nav .cta,nav .cta:hover{background:var(--gold);color:var(--ink);font-weight:700}
+
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border:0;border-radius:99px;background:var(--ink);color:#fff;font:700 17px Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-3px)}.btn:active{transform:scale(.96)}
+.btn.gold{background:var(--gold);color:var(--ink)}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+
+.hero{position:relative;min-height:min(100svh,900px);padding:92px 0 0;overflow:hidden;display:flex;flex-direction:column}
+.word{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:min(23.5vw,360px);line-height:1;text-align:center;white-space:nowrap;color:#fff;user-select:none;-webkit-user-select:none}
+.word span{display:inline-block;will-change:transform}
+.pitch{position:relative;z-index:2;width:100%;margin-top:auto;padding-bottom:clamp(28px,5vw,56px)}
+.pitch strong{display:block;font-size:clamp(26px,3.2vw,40px);line-height:1.1;max-width:15em}
+.pitch p{margin:14px 0 24px;max-width:34em;font-size:18px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.guy{position:absolute;right:max(1vw,calc(50vw - 620px));bottom:-14px;width:min(35vw,430px);padding:0;border:0;background:none;cursor:pointer;touch-action:manipulation}
+.guy svg{display:block;width:100%;height:auto;overflow:visible;transform:perspective(900px) rotateY(calc(var(--x,0)*14deg)) rotateX(calc(var(--y,0)*-7deg)) translateX(calc(var(--x,0)*12px));transition:transform .18s ease-out}
+.guy .tip{position:absolute;right:calc(50% + 24%);top:12%;background:var(--ink);color:#fff;border-radius:99px;padding:8px 14px;font:500 14px Archivo,Arial,sans-serif;white-space:nowrap}
+.hat{transform-box:fill-box;transform-origin:50% 100%}
+.pop .hat{animation:pop 1.3s cubic-bezier(.3,.7,.4,1)}
+@keyframes pop{0%{transform:none}35%{transform:translate(30px,-150px) rotate(200deg)}65%{transform:translate(8px,-60px) rotate(345deg)}82%{transform:translate(0,0) rotate(360deg)}90%{transform:translateY(-14px) rotate(360deg)}100%{transform:rotate(360deg)}}
+
+.about{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end}
+.about p{font-size:clamp(21px,2.3vw,28px);line-height:1.4}
+.about p+p{margin-top:20px}
+.clock b{display:block;font:400 clamp(56px,8vw,104px)/1 Anton,Impact,sans-serif;color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.games{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:36px;align-items:start}
+.stage{position:sticky;top:96px;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:var(--ink)}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.12);transition:opacity .35s,transform .6s}
+.stage img.on{opacity:1;transform:none}
+.game{padding:26px 0;border-top:3px solid var(--ink)}
+.game h3{font:400 clamp(36px,4.6vw,60px)/1.05 Anton,Impact,sans-serif;transition:transform .25s,color .25s}
+.game.on h3{transform:translateX(12px);color:var(--plum)}
+.game p{margin:10px 0 18px;max-width:38em}
+.game img{display:none}
+
+#play h2+p{margin-top:12px;max-width:44em}
+.box{position:relative;margin-top:28px;border-radius:14px;overflow:hidden;background:#8fd6ff}
+canvas{display:block;width:100%;height:420px;touch-action:pan-y;outline-offset:-4px}
+.over{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;text-align:center;background:#15130fb8;color:#fff;padding:16px}
+.over[hidden]{display:none}
+.over b{font:400 clamp(32px,5vw,54px)/1.05 Anton,Impact,sans-serif}
+
+.views{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px;margin-top:36px}
+.views b{display:block;font:400 clamp(64px,10vw,136px)/1 Anton,Impact,sans-serif;color:var(--gold);white-space:nowrap;font-variant-numeric:tabular-nums}
+.views p{margin:10px 0 20px}
+
+.end{padding-bottom:0;overflow:hidden;text-align:center}
+.end h2{font-size:clamp(56px,13vw,184px);color:#fff}
+.end p{margin:18px auto 24px;font-size:19px}
+.end .row{justify-content:center}
+.end img{display:block;width:min(78vw,420px);margin:12px auto 0}
+footer{background:var(--ink);color:#fff;padding-block:22px;font-size:14px}
+
+@media(max-width:820px){
+ .hero{min-height:0}
+ .word{margin-top:6px}
+ .guy{position:relative;right:auto;bottom:auto;order:2;width:min(84vw,400px);margin:-5vw auto 0}
+ .pitch{order:3;margin-top:0;padding-top:28px;background:var(--gold)}
+ .about,.games{grid-template-columns:minmax(0,1fr)}
+ .stage{display:none}
+ .game img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:18px}
+ .game.on h3{transform:none}
+ nav .name{display:none}
+ canvas{height:380px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{animation:none!important;transition:none!important}}
 </style></head><body>
-<div class="bar"><nav class="in" aria-label="Main"><a class="name" href="#top">Novacreat</a><a href="#work">Work</a><a href="#games">Games</a><a href="#content">Content</a><a href="#contact">Contact</a></nav></div>
-<header id="top">
-<div class="in intro"><h1>Novacreat</h1><p><strong>Principal gameplay engineer</strong></p><p>I make Roblox games and help run them. Administrator and developer at TADA Games.</p><div class="go"><a class="play" href="#games">See my games</a><a class="play alt" href="#contact">Contact me</a></div></div>
-<svg id="scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A blocky character climbing a floating obstacle course toward a flag"></svg>
+<div class="bar"><nav aria-label="Main"><a class="name" href="#top">Novacreat</a><a href="#games">Games</a><a href="#play">Play</a><a href="#content">Content</a><a class="cta" href="#contact">Message me</a></nav></div>
+
+<header class="hero" id="top">
+<h1 class="word" id="word" aria-label="Novacreat"></h1>
+<button class="guy" id="guy" type="button" aria-label="Knock off the avatar's hat">
+<svg viewBox="170 20 510 668" aria-hidden="true">
+<defs>
+<clipPath id="ch"><path id="hp" d="M320 96L372 20H516L552 112V146Q520 166 478 167Q436 168 398 160Q350 150 320 128Z"/></clipPath>
+<mask id="cb"><rect x="0" y="0" width="720" height="720" fill="#fff"/><use href="#hp" fill="#000" stroke="#000" stroke-width="5"/></mask>
+<linearGradient id="sk"><stop stop-color="#a07c60"/><stop offset=".55" stop-color="#b58e6f"/><stop offset="1" stop-color="#9a765b"/></linearGradient>
+</defs>
+<path d="M362 176V112Q364 84 394 82H468Q500 84 502 112L500 176Z" fill="url(#sk)"/>
+<ellipse cx="424" cy="156" rx="6" ry="14" fill="#111"/><ellipse cx="450" cy="157" rx="6" ry="14" fill="#111"/>
+<image href="img/avatar.png" width="720" height="720" mask="url(#cb)"/>
+<g class="hat"><image href="img/avatar.png" width="720" height="720" clip-path="url(#ch)"/></g>
+</svg>
+<span class="tip" id="tip">Click the hat</span>
+</button>
+<div class="in pitch"><strong>Principal gameplay engineer making Roblox games.</strong><p>Administrator and developer at TADA Games, plus two games I built on my own.</p><div class="row"><a class="btn" href="#games">See my games</a><a class="btn line" href="#play">Play one right here</a></div></div>
 </header>
+
 <main>
-<section id="work"><div class="in"><h2>What I'm working on</h2><div class="roles">
-<div><h3>TADA Games</h3><p>Administrator and developer. I help run the studio and work on its cruise ship tycoon, Ocean Empire. Our Roblox group reached 1,000 members in December 2026.</p></div>
-<div><h3>My own games</h3><p>I made Outfit Loader and Weird Guests myself, separate from the studio.</p></div>
+<section class="stripe" id="about"><div class="in about">
+<div><p>I’m Novacreat. At TADA Games I help run the studio and work on Ocean Empire, our cruise ship tycoon. Our Roblox group reached 1,000 members in December 2026.</p><p>Outside the studio, I made Outfit Loader and Weird Guests myself.</p></div>
+<div class="clock"><b id="clock">Pacific</b><span>My time right now (Pacific)</span></div>
+</div></section>
+
+<section class="white" id="games"><div class="in"><h2>Games I’ve worked on</h2><div class="games"><div id="list"></div><div class="stage" id="stage" aria-hidden="true"></div></div></div></section>
+
+<section id="play"><div class="in"><h2>Dodge the pianos</h2><p>A tiny version of one night in Weird Guests. Move with the arrow keys, A and D, your mouse or your finger. You get three hearts.</p>
+<div class="box"><canvas id="cv" tabindex="0" aria-label="Piano dodging game. Use the left and right arrow keys."></canvas><div class="over" id="over"><b id="msg">Ready?</b><span id="sub">Pianos fall faster the longer you last.</span><button class="btn gold" id="go" type="button">Start</button></div></div></div></section>
+
+<section class="stripe" id="content"><div class="in"><h2>Content I run</h2><p style="margin-top:12px">I run Kiptellsstories on Instagram and YouTube, plus other AI content accounts.</p><div class="views">
+<div><b data-n="4.3">4.3M</b><p>Instagram views across my accounts in 30 days, as of December 2026</p><a class="btn gold" href="https://www.instagram.com/kiptellsstories/" target="_blank" rel="noopener">Kiptellsstories on Instagram</a></div>
+<div><b data-n="1.8">1.8M</b><p>YouTube views across my accounts, and growing</p><a class="btn gold" href="https://www.youtube.com/@kiptellsstories" target="_blank" rel="noopener">Kiptellsstories on YouTube</a></div>
 </div></div></section>
-<section id="games"><div class="in"><h2>Games</h2><div class="games" id="list"></div></div></section>
-<section id="content"><div class="in"><h2>Content I run</h2><p>I run <strong>Kiptellsstories</strong> on Instagram and YouTube, plus other AI content accounts.</p><div class="roles stats">
-<div><span class="big">4.3 million</span><p>Instagram views across my accounts in 30 days, as of December 2026.</p><a class="play" href="https://www.instagram.com/kiptellsstories/" target="_blank" rel="noopener">Kiptellsstories on Instagram</a></div>
-<div><span class="big">1.8 million</span><p>YouTube views across my accounts, and growing.</p><a class="play" href="https://www.youtube.com/@kiptellsstories" target="_blank" rel="noopener">Kiptellsstories on YouTube</a></div>
-</div></div></section>
-<section id="contact"><div class="in"><div><h2>Want to work together?</h2><p>Message me on Discord: <strong>Novacreat</strong>. I'm on Pacific time.</p></div><button id="copy" type="button" aria-live="polite">Copy Discord username</button></div></section>
+
+<section class="end" id="contact"><div class="in"><h2>Got a game in mind?</h2><p>Message me on Discord: <strong>Novacreat</strong></p><div class="row"><button class="btn" id="copy" type="button" aria-live="polite">Copy Discord username</button><a class="btn line" href="https://www.roblox.com/users/9609230860/profile" target="_blank" rel="noopener">My Roblox profile</a></div><img src="img/headshot.png" alt="Novacreat’s Roblox avatar: a frowning character in a black pinstripe suit and fedora" width="420" height="420"></div></section>
 </main>
 <footer><div class="in">Made by Novacreat. Not affiliated with or endorsed by Roblox Corporation.</div></footer>
+
 <script>
 {
-const P=(pts,f)=>`<polygon points="${pts.map(p=>p.join()).join(' ')}" fill="${f}"/>`;
-// Isometric box: x,y is the centre of its base; w,d,h are in units of u; c is [top, left, right]
-const box=(x,y,w,d,h,u,c)=>{
-  const X=x-(w-d)*u/2,Y=y-h*u-(w+d)*u/4,H=h*u;
-  const r=[X+w*u,Y+w*u/2],f=[X+(w-d)*u,Y+(w+d)*u/2],l=[X-d*u,Y+d*u/2],dn=p=>[p[0],p[1]+H];
-  return P([l,f,dn(f),dn(l)],c[1])+P([f,r,dn(r),dn(f)],c[2])+P([[X,Y],r,f,l],c[0]);
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// Giant name: letters move away from the pointer
+const word=$('word');
+word.innerHTML=[...'NOVACREAT'].map(c=>`<span aria-hidden="true">${c}</span>`).join('');
+const fitWord=()=>{word.style.fontSize='100px';const r=document.createRange();r.selectNodeContents(word);const w=r.getBoundingClientRect().width;word.style.fontSize=Math.min(380,100*document.documentElement.clientWidth*.93/w)+'px'};
+fitWord();document.fonts?.ready.then(fitWord);addEventListener('resize',fitWord);
+const L=[...word.children].map(el=>({el,x:0,y:0,r:0}));
+let mx=-9999,my=-9999,awake=false;
+const settle=()=>{
+  let busy=false;
+  const box=word.getBoundingClientRect();
+  for(const l of L){
+    const cx=box.left+l.el.offsetLeft-word.offsetLeft+l.el.offsetWidth/2,cy=box.top+box.height/2;
+    const dx=cx-mx,dy=cy-my,R=box.height*1.1,f=Math.max(0,1-Math.hypot(dx,dy)/R);
+    const tx=Math.sign(dx)*f*34,ty=(dy<0?-1:1)*f*42,tr=Math.sign(dx)*f*12;
+    l.x+=(tx-l.x)*.16;l.y+=(ty-l.y)*.16;l.r+=(tr-l.r)*.16;
+    if(Math.abs(tx-l.x)+Math.abs(ty-l.y)>.1)busy=true;
+    l.el.style.transform=`translate(${l.x.toFixed(1)}px,${l.y.toFixed(1)}px) rotate(${l.r.toFixed(1)}deg)`;
+  }
+  if(busy)requestAnimationFrame(settle);else awake=false;
 };
-const C={red:['#ff6a55','#e8412c','#b52a1a'],yel:['#ffe07a','#ffc933','#d99a14'],blu:['#5b8dff','#2f62e0','#1f45a8'],wht:['#ffffff','#dbe8f5','#b3c8de'],grs:['#7fd65a','#57b038','#3d8a28'],drt:['#b57a4a','#96603a','#70452a'],skn:['#ffd9a8','#f7c288','#d99c62'],ink:['#33507a','#223a5e','#152642']};
-const tree=(x,y,u)=>box(x,y,.7,.7,2,u,C.drt)+box(x,y-1.8*u,2.4,2.4,1.5,u,C.grs)+box(x,y-3.3*u,1.4,1.4,1,u,C.grs);
-const isle=(x,y,w,u)=>box(x,y+2.4*u,w*.6,w*.6,1.6,u,C.drt)+box(x,y+1.2*u,w,w,1.2,u,C.drt)+box(x,y,w,w,.6,u,C.grs);
-const cloud=(x,y,u)=>`<g opacity=".8">${box(x,y,5,2,1,u,C.wht)+box(x+u,y-u,2.4,1.4,1,u,C.wht)}</g>`;
-const guy=(x,y,u,top=C.red,leg=C.ink,skin=C.skn,hat=C.yel)=>{
-  const hy=y-4*u;
-  const eye=o=>P([[o,hy-.35*u],[o+.2*u,hy-.25*u],[o+.2*u,hy+.1*u],[o,hy]],'#10243e');
-  return box(x,y,2,1,2,u,leg)+box(x-1.5*u,y-3*u,1,1,2,u,skin)+box(x,y-2*u,2,1,2,u,top)+box(x+1.5*u,y-1.25*u,1,1,2,u,skin)
-  +box(x,hy,1.3,1.3,1.2,u,skin)+eye(x-.95*u)+eye(x-.45*u)+box(x,hy-1.2*u,1.4,1.4,.35,u,hat);
-};
-const flag=(x,y,u)=>`<rect x="${x-3}" y="${y-6*u}" width="6" height="${6*u}" fill="#fff"/>`+P([[x+3,y-6*u],[x+3.4*u,y-4.9*u],[x+3,y-3.8*u]],'#e8412c');
-document.getElementById('scene').innerHTML=
- `<circle cx="850" cy="110" r="66" style="fill:var(--sun)"/>`
- +cloud(120,120,20)+cloud(500,110,15)+cloud(1090,420,22)+cloud(560,470,24)
- +isle(170,360,7,24)+tree(105,345,20)+tree(215,318,17)
- +box(385,420,3,3,1,24,C.red)+box(505,370,3,3,1,24,C.yel)
- +box(630,325,3.4,3.4,1,24,C.blu)+guy(630,301,17)
- +box(765,300,3,3,1,24,C.wht)+box(880,250,2.6,2.6,1,24,C.red)
- +isle(1040,225,6,23)+tree(1090,215,16)+flag(1010,212,20);
+const wake=()=>{if(!awake&&!calm){awake=true;requestAnimationFrame(settle)}};
+const guy=$('guy');
+$('top').addEventListener('pointermove',e=>{
+  mx=e.clientX;my=e.clientY;wake();
+  if(!calm){guy.style.setProperty('--x',(e.clientX/innerWidth*2-1).toFixed(2));guy.style.setProperty('--y',(e.clientY/innerHeight*2-1).toFixed(2))}
+});
+const rest=()=>{mx=my=-9999;wake()};
+$('top').addEventListener('pointerleave',rest);
+$('top').addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')rest()});
+
+// Hat
+let hats=0;
+const lines=['Hey, my hat!','Again?','That’s a good hat.','Okay, stop.','You could be playing my games.'];
+guy.addEventListener('click',()=>{guy.classList.remove('pop');void guy.offsetWidth;guy.classList.add('pop');$('tip').textContent=lines[Math.min(hats++,lines.length-1)]});
+
+// Clock
+const tick=()=>{$('clock').textContent=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'2-digit'}).format(new Date())};
+tick();setInterval(tick,5000);
+
+// Games
 const games=[
- ['Ocean Empire','ocean-empire','Developer with TADA Games. I did some of the scripting and modeling.','71320594584704','A cruise ship at sea at sunset'],
- ['Outfit Loader','outfit-loader','My own game. I made the whole thing.','76885470605512','A row of characters wearing different outfits'],
- ['Weird Guests','weird-guests','My own game. I made the whole thing.','81573786102190','A character under falling purple pianos with one heart left']
+ ['Ocean Empire','ocean-empire','71320594584704','Developer with TADA Games. I did some of the scripting and modeling. Build a cruise ship deck by deck, then sail it between ports.','A cruise ship at sea at sunset'],
+ ['Outfit Loader','outfit-loader','76885470605512','My own game, made start to finish. Load any player’s outfits and try them on.','A row of characters wearing different outfits'],
+ ['Weird Guests','weird-guests','81573786102190','My own game, made start to finish. A party game where every night brings a strange new rule to survive.','A character under falling purple pianos with one heart left']
 ];
-document.getElementById('list').innerHTML=games.map(([n,f,did,id,alt])=>
- `<article><img src="img/${f}.jpg" alt="${alt}"><div><h3>${n}</h3><p>${did}</p><a class="play" href="https://www.roblox.com/games/${id}/" target="_blank" rel="noopener" aria-label="Play ${n} on Roblox">Play on Roblox</a></div></article>`).join('');
-const b=document.getElementById('copy');
-b.onclick=async()=>{try{await navigator.clipboard.writeText('Novacreat');b.textContent='Copied'}catch{b.textContent='Username: Novacreat'}};
+$('list').innerHTML=games.map(([n,f,id,d,a],i)=>`<div class="game${i?'':' on'}"><img src="img/${f}.jpg" alt="${a}"><h3>${n}</h3><p>${d}</p><a class="btn" href="https://www.roblox.com/games/${id}/" target="_blank" rel="noopener" aria-label="Play ${n} on Roblox">Play on Roblox</a></div>`).join('');
+$('stage').innerHTML=games.map(([,f],i)=>`<img src="img/${f}.jpg" alt="" class="${i?'':'on'}">`).join('');
+const rows=[...$('list').children],pics=[...$('stage').children];
+const pick=i=>[rows,pics].forEach(s=>s.forEach((el,j)=>el.classList.toggle('on',i===j)));
+rows.forEach((r,i)=>{r.addEventListener('pointerenter',()=>pick(i));r.addEventListener('focusin',()=>pick(i))});
+
+// Count up the view numbers once, when they come into view
+const nums=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;nums.unobserve(e.target);if(calm)return;
+  const n=+e.target.dataset.n,t0=performance.now();
+  const step=t=>{const k=Math.min(1,(t-t0)/1100);e.target.textContent=(n*(1-(1-k)**3)).toFixed(1)+'M';if(k<1)requestAnimationFrame(step)};
+  requestAnimationFrame(step);
+}),{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(el=>nums.observe(el));
+
+// Piano game
+const cv=$('cv'),g=cv.getContext('2d'),face=new Image();
+let W=0,H=0,on=false,px=0,tx=null,keys={},P=[],lives=3,time=0,next=0,safe=0,last=0,best=0;
+try{best=+localStorage.getItem('pianoBest')||0}catch{}
+const S=84,GY=()=>H-46;
+const size=()=>{const d=Math.min(2,devicePixelRatio||1),old=W;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);px=old?px/old*W:W/2;draw()};
+const piano=(x,y,s,r)=>{g.save();g.translate(x,y);g.rotate(r);g.scale(s,s);
+  g.fillStyle='#4b1f78';g.fillRect(-40,-34,80,68);g.fillStyle='#6b2fa3';g.fillRect(-44,-40,88,12);g.fillRect(-36,-24,72,22);
+  g.fillStyle='#f7b516';g.fillRect(-28,-20,10,10);g.fillRect(18,-20,10,10);
+  g.fillStyle='#fff';g.fillRect(-42,2,84,16);g.fillStyle='#15130f';for(let i=-36;i<40;i+=12)g.fillRect(i,2,6,9);
+  g.restore()};
+const heart=(x,y,full)=>{g.fillStyle=full?'#e8303a':'#15130f55';g.beginPath();g.moveTo(x,y+18);g.bezierCurveTo(x-22,y+2,x-10,y-12,x,y-2);g.bezierCurveTo(x+10,y-12,x+22,y+2,x,y+18);g.fill()};
+function draw(){
+  g.fillStyle='#8fd6ff';g.fillRect(0,0,W,H);
+  g.fillStyle='#bfe7ff';for(let i=0;i<W;i+=150)g.fillRect(i+20,GY()-110-(i*7%70),96,200);
+  g.fillStyle='#57b038';g.fillRect(0,GY(),W,60);g.fillStyle='#3d8a28';g.fillRect(0,GY()+14,W,60);
+  for(const p of P){const k=Math.max(0,Math.min(1,p.y/GY()));g.fillStyle='#15130f44';g.beginPath();g.ellipse(p.x,GY()+6,44*p.s*k,7*k,0,0,7);g.fill();piano(p.x,p.y,p.s,p.r)}
+  if(face.complete&&face.naturalWidth&&!(safe>0&&Math.floor(safe*10)%2))g.drawImage(face,px-S/2,GY()-S+4,S,S);
+  for(let i=0;i<3;i++)heart(28+i*38,26,i<lives);
+  g.fillStyle='#15130f';g.font='700 18px Archivo,Arial,sans-serif';g.textAlign='right';g.fillText(time.toFixed(1)+'s   Best '+best.toFixed(1)+'s',W-16,34);
+}
+const frame=t=>{
+  if(!on)return;
+  const dt=Math.min(.04,(t-last)/1000);last=t;time+=dt;safe-=dt;next-=dt;
+  const dir=(keys.r?1:0)-(keys.l?1:0);
+  if(dir){px+=dir*460*dt;tx=null}else if(tx!==null)px+=Math.max(-620*dt,Math.min(620*dt,tx-px));
+  px=Math.max(S/2,Math.min(W-S/2,px));
+  if(next<=0){const s=.7+Math.random()*.35;P.push({x:Math.random()<.45?Math.max(40,Math.min(W-40,px+(Math.random()-.5)*80)):40+Math.random()*(W-80),y:-50,s,r:(Math.random()-.5)*.5,v:190+time*9+Math.random()*70});next=Math.max(.28,(W<500?1:.75)-time*.014)}
+  for(const p of P){p.y+=p.v*dt;
+    if(safe<=0&&Math.abs(p.x-px)<40*p.s+22&&p.y+32*p.s>GY()-58&&p.y-32*p.s<GY()){lives--;safe=1.2;p.y=H+99}}
+  P=P.filter(p=>p.y<GY()+20);
+  draw();
+  if(lives<=0)return end();
+  requestAnimationFrame(frame);
+};
+function end(){on=false;const rec=time>best;if(rec){best=time;try{localStorage.setItem('pianoBest',best.toFixed(1))}catch{}}
+  draw();$('msg').textContent=`You lasted ${time.toFixed(1)} seconds`;$('sub').textContent=rec?'That’s your best run yet.':`Your best is ${best.toFixed(1)} seconds.`;$('go').textContent='Play again';$('over').hidden=false}
+$('go').addEventListener('click',()=>{lives=3;time=0;P=[];next=.4;safe=0;tx=null;keys={};px=W/2;on=true;$('over').hidden=true;cv.focus({preventScroll:true});last=performance.now();requestAnimationFrame(frame)});
+const key=(e,v)=>{const k={ArrowLeft:'l',a:'l',A:'l',ArrowRight:'r',d:'r',D:'r'}[e.key];if(k&&on){keys[k]=v;e.preventDefault()}};
+addEventListener('keydown',e=>key(e,true));addEventListener('keyup',e=>key(e,false));addEventListener('blur',()=>{keys={}});
+const aim=e=>{if(on)tx=e.clientX-cv.getBoundingClientRect().left};
+cv.addEventListener('pointermove',aim);cv.addEventListener('pointerdown',aim);
+const fit=new ResizeObserver(size);fit.observe(cv);
+face.onload=draw;face.src='img/headshot.png';
+
+// Copy
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('Novacreat');$('copy').textContent='Copied'}catch{$('copy').textContent='Username: Novacreat'}});
 }
 </script>
 </body></html>
