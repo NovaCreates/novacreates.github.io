@@ -102,7 +102,7 @@ footer{background:var(--ink);color:#fff;padding-block:22px;font-size:14px}
 
 <header class="hero" id="top">
 <h1 class="word" id="word" aria-label="Novacreat"></h1>
-<button class="guy" id="guy" type="button" aria-label="Knock off the avatar's hat">
+<button class="guy" id="guy" type="button" data-goatcounter-click="Clicked the hat" data-goatcounter-title="Clicked the hat" aria-label="Knock off the avatar's hat">
 <svg viewBox="170 20 510 668" aria-hidden="true">
 <defs>
 <clipPath id="ch"><path id="hp" d="M320 96L372 20H516L552 112V146Q520 166 478 167Q436 168 398 160Q350 150 320 128Z"/></clipPath>
@@ -126,14 +126,14 @@ footer{background:var(--ink);color:#fff;padding-block:22px;font-size:14px}
 <section class="white" id="games"><div class="in"><h2>Games I’ve worked on</h2><div class="games"><div id="list"></div><div class="stage" id="stage" aria-hidden="true"></div></div></div></section>
 
 <section id="play"><div class="in"><h2>Dodge the pianos</h2><p>A tiny version of one night in Weird Guests. Move with the arrow keys, A and D, your mouse or your finger. You get three hearts.</p>
-<div class="box"><canvas id="cv" tabindex="0" aria-label="Piano dodging game. Use the left and right arrow keys."></canvas><div class="over" id="over"><b id="msg">Ready?</b><span id="sub">Pianos fall faster the longer you last.</span><button class="btn gold" id="go" type="button">Start</button></div></div></div></section>
+<div class="box"><canvas id="cv" tabindex="0" aria-label="Piano dodging game. Use the left and right arrow keys."></canvas><div class="over" id="over"><b id="msg">Ready?</b><span id="sub">Pianos fall faster the longer you last.</span><button class="btn gold" id="go" type="button" data-goatcounter-click="Played the piano game" data-goatcounter-title="Played the piano game">Start</button></div></div></div></section>
 
 <section class="stripe" id="content"><div class="in"><h2>Content I run</h2><p style="margin-top:12px">I run Kiptellsstories on Instagram and YouTube, plus other AI content accounts.</p><div class="views">
-<div><b data-n="4.3">4.3M</b><p>Instagram views across my accounts in 30 days, as of December 2026</p><a class="btn gold" href="https://www.instagram.com/kiptellsstories/" target="_blank" rel="noopener">Kiptellsstories on Instagram</a></div>
-<div><b data-n="1.8">1.8M</b><p>YouTube views across my accounts, and growing</p><a class="btn gold" href="https://www.youtube.com/@kiptellsstories" target="_blank" rel="noopener">Kiptellsstories on YouTube</a></div>
+<div><b data-n="4.3">4.3M</b><p>Instagram views across my accounts in 30 days, as of December 2026</p><a class="btn gold" href="https://www.instagram.com/kiptellsstories/" data-goatcounter-click="Opened Instagram" data-goatcounter-title="Opened Instagram" target="_blank" rel="noopener">Kiptellsstories on Instagram</a></div>
+<div><b data-n="1.8">1.8M</b><p>YouTube views across my accounts, and growing</p><a class="btn gold" href="https://www.youtube.com/@kiptellsstories" data-goatcounter-click="Opened YouTube" data-goatcounter-title="Opened YouTube" target="_blank" rel="noopener">Kiptellsstories on YouTube</a></div>
 </div></div></section>
 
-<section class="end" id="contact"><div class="in"><h2>Got a game in mind?</h2><p>Message me on Discord: <strong>Novacreat</strong></p><div class="row"><button class="btn" id="copy" type="button" aria-live="polite">Copy Discord username</button><a class="btn line" href="https://www.roblox.com/users/9609230860/profile" target="_blank" rel="noopener">My Roblox profile</a></div><svg class="bye" viewBox="104 14 640 400" role="img" aria-label="Novacreat tipping his hat"><image class="nod" href="img/hat-tip.png" width="720" height="720"/></svg></div></section>
+<section class="end" id="contact"><div class="in"><h2>Got a game in mind?</h2><p>Message me on Discord: <strong>Novacreat</strong></p><div class="row"><button class="btn" id="copy" type="button" data-goatcounter-click="Copied Discord username" data-goatcounter-title="Copied Discord username" aria-live="polite">Copy Discord username</button><a class="btn line" href="https://www.roblox.com/users/9609230860/profile" data-goatcounter-click="Opened Roblox profile" data-goatcounter-title="Opened Roblox profile" target="_blank" rel="noopener">My Roblox profile</a></div><svg class="bye" viewBox="104 14 640 400" role="img" aria-label="Novacreat tipping his hat"><image class="nod" href="img/hat-tip.png" width="720" height="720"/></svg></div></section>
 </main>
 <footer><div class="in">Made by Novacreat. Not affiliated with or endorsed by Roblox Corporation.</div></footer>
 
@@ -186,7 +186,7 @@ const games=[
  ['Outfit Loader','outfit-loader','76885470605512','My own game, made start to finish. Load any player’s outfits and try them on.','A row of characters wearing different outfits'],
  ['Weird Guests','weird-guests','81573786102190','My own game, made start to finish. A party game where every night brings a strange new rule to survive.','A character under falling purple pianos with one heart left']
 ];
-$('list').innerHTML=games.map(([n,f,id,d,a],i)=>`<div class="game${i?'':' on'}"><img src="img/${f}.jpg" alt="${a}"><h3>${n}</h3><p>${d}</p><a class="btn" href="https://www.roblox.com/games/${id}/" target="_blank" rel="noopener" aria-label="Play ${n} on Roblox">Play on Roblox</a></div>`).join('');
+$('list').innerHTML=games.map(([n,f,id,d,a],i)=>`<div class="game${i?'':' on'}"><img src="img/${f}.jpg" alt="${a}"><h3>${n}</h3><p>${d}</p><a class="btn" href="https://www.roblox.com/games/${id}/" data-goatcounter-click="Play ${n}" data-goatcounter-title="Play ${n}" target="_blank" rel="noopener" aria-label="Play ${n} on Roblox">Play on Roblox</a></div>`).join('');
 $('stage').innerHTML=games.map(([,f],i)=>`<img src="img/${f}.jpg" alt="" class="${i?'':'on'}">`).join('');
 const rows=[...$('list').children],pics=[...$('stage').children];
 const pick=i=>[rows,pics].forEach(s=>s.forEach((el,j)=>el.classList.toggle('on',i===j)));
@@ -249,5 +249,9 @@ face.onload=draw;face.src='img/headshot.png';
 // Copy
 $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('Novacreat');$('copy').textContent='Copied'}catch{$('copy').textContent='Username: Novacreat'}});
 }
+</script>
+<script>
+// Visitor counter: only runs on the real site, not on previews
+if(location.hostname==='novacreates.github.io'){const c=document.createElement('script');c.async=true;c.dataset.goatcounter='https://novacreat.goatcounter.com/count';c.src='https://gc.zgo.at/count.js';document.body.append(c)}
 </script>
 </body></html>
